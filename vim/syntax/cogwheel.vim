@@ -11,7 +11,7 @@ endif
 
 syntax case match
 
-syn keyword cogKeyword    exit mut or and yield if else not while break new var public import alias
+syn keyword cogKeyword    exit mut or and yield if else not while break new def public import alias
 syn keyword cogType       int uint float boolean void char
 syn keyword cogBoolean    true false null
 
